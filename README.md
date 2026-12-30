@@ -1,0 +1,89 @@
+**English** · [简体中文](README.zh-CN.md)
+
+# Tech CEO Pixel Avatars (`tron.tech-ceo-avatars`)
+
+A pure-declarative **Tron** capability pack (Tier 2a: `platform: "any"`, `runtime: "declarative"`) built on the `eliteforge-agent-framework` dynamic capability pack protocol. It contributes 12 retro 16-bit pixel-art Agent avatars of iconic leaders from top IT and AI companies via `tron/avatars.json`, with no native binaries, background processes, or tool permissions.
+
+Once installed and enabled, all avatars appear in Tron's Agent avatar picker using persisted IDs of the form `pack:tron.tech-ceo-avatars/<id>`, with `"pixelated": true` for crisp nearest-neighbor pixel rendering.
+
+## Included Avatars
+
+| Preview | ID | Label | Role | Persisted ID |
+| --- | --- | --- | --- | --- |
+| <img src="avatars/sam-altman.webp" width="64" height="64" alt="Sam Altman"> | `sam-altman` | Sam Altman · OpenAI | CEO, OpenAI | `pack:tron.tech-ceo-avatars/sam-altman` |
+| <img src="avatars/tibo.webp" width="64" height="64" alt="Tibo"> | `tibo` | Tibo · OpenAI | Product Lead, OpenAI (Reset Easter egg) | `pack:tron.tech-ceo-avatars/tibo` |
+| <img src="avatars/dario-amodei.webp" width="64" height="64" alt="Dario Amodei"> | `dario-amodei` | Dario Amodei · Anthropic | Co-founder & CEO, Anthropic | `pack:tron.tech-ceo-avatars/dario-amodei` |
+| <img src="avatars/jensen-huang.webp" width="64" height="64" alt="Jensen Huang"> | `jensen-huang` | Jensen Huang · NVIDIA | Founder & CEO, NVIDIA | `pack:tron.tech-ceo-avatars/jensen-huang` |
+| <img src="avatars/elon-musk.webp" width="64" height="64" alt="Elon Musk"> | `elon-musk` | Elon Musk · xAI / Tesla | CEO, xAI / Tesla / SpaceX | `pack:tron.tech-ceo-avatars/elon-musk` |
+| <img src="avatars/tim-cook.webp" width="64" height="64" alt="Tim Cook"> | `tim-cook` | Tim Cook · Apple | CEO, Apple | `pack:tron.tech-ceo-avatars/tim-cook` |
+| <img src="avatars/satya-nadella.webp" width="64" height="64" alt="Satya Nadella"> | `satya-nadella` | Satya Nadella · Microsoft | CEO, Microsoft | `pack:tron.tech-ceo-avatars/satya-nadella` |
+| <img src="avatars/sundar-pichai.webp" width="64" height="64" alt="Sundar Pichai"> | `sundar-pichai` | Sundar Pichai · Google | CEO, Google / Alphabet | `pack:tron.tech-ceo-avatars/sundar-pichai` |
+| <img src="avatars/mark-zuckerberg.webp" width="64" height="64" alt="Mark Zuckerberg"> | `mark-zuckerberg` | Mark Zuckerberg · Meta | Founder & CEO, Meta | `pack:tron.tech-ceo-avatars/mark-zuckerberg` |
+| <img src="avatars/liang-wenfeng.webp" width="64" height="64" alt="Liang Wenfeng"> | `liang-wenfeng` | Liang Wenfeng · DeepSeek | Founder & CEO, DeepSeek | `pack:tron.tech-ceo-avatars/liang-wenfeng` |
+| <img src="avatars/lei-jun.webp" width="64" height="64" alt="Lei Jun"> | `lei-jun` | Lei Jun · Xiaomi | Founder & CEO, Xiaomi | `pack:tron.tech-ceo-avatars/lei-jun` |
+| <img src="avatars/jeff-bezos.webp" width="64" height="64" alt="Jeff Bezos"> | `jeff-bezos` | Jeff Bezos · Amazon | Founder, Amazon | `pack:tron.tech-ceo-avatars/jeff-bezos` |
+
+Each portrait is encoded as a `1024×1024` WebP (quality 90, method 6, ~20–31 KB per image), well under Tron's `2 MiB` per-avatar limit.
+
+## Structure
+
+```text
+eliteforge-capability-tech-ceo-avatars/
+├── manifest.json          # Pack manifest (platform: any, runtime: declarative, framework: ^1.2.0)
+├── tron/
+│   └── avatars.json       # Tron avatar contribution (version: 1, pixelated: true)
+├── avatars/
+│   └── *.webp             # 12 retro 16-bit pixel-art portraits (1024×1024 WebP)
+├── scripts/
+│   ├── archive.mjs        # Deterministic ZIP32 + SHA-256 checksums.json packager
+│   ├── build.mjs          # Static validator mirroring Framework & host_avatars.rs rules
+│   └── project.mjs        # Unified Makefile command runner
+├── assets/mitna/          # MITNA-1.0 license badges
+├── Makefile
+├── LICENSE
+├── README.md
+└── README.zh-CN.md
+```
+
+## Validation & Build
+
+Requires only Node.js >= 22 (zero external dependencies):
+
+```sh
+make doctor   # Check Node.js version and layout
+make lint     # Validate manifest.json, tron/avatars.json, and all avatar files
+make build    # Build deterministic checksummed ZIP into output/
+```
+
+Output artifact:
+
+```text
+output/tron.tech-ceo-avatars.any-0.1.0.zip
+```
+
+## Adding More Avatars
+
+1. Add a square image (`png`, `jpg`, `jpeg`, `gif`, `webp`, `svg`, or `ico`; <= 2 MiB; `1024×1024` WebP recommended) under `avatars/<id>.webp`.
+2. Add an entry in `tron/avatars.json` with `id`, `label.zh-CN`, `label.en-US`, `file`, and `pixelated: true` (up to 64 avatars per pack).
+3. List the file path in `manifest.json`'s `resources` array.
+4. Run `make lint && make build`.
+
+## Notice
+
+These portraits are AI-generated stylized pixel-art caricatures provided solely for customizing local Agent avatars in Tron. They do not imply official endorsement by any individual or company.
+
+## License
+
+<p>
+  <a href="LICENSE">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/mitna/logo-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/mitna/logo-light.svg">
+      <img alt="MITNA-1.0: MIT + NO ANTHROPIC License" src="assets/mitna/logo-dark.svg" height="40">
+    </picture>
+  </a>
+  <br>
+  <a href="LICENSE"><img alt="MITNA-1.0: NO ANTHROPIC" src="assets/mitna/badge.svg"></a>
+</p>
+
+[MIT + NO ANTHROPIC License (MITNA-1.0)](LICENSE) (`LicenseRef-MITNA-1.0`)

@@ -1,0 +1,89 @@
+[English](README.md) · **简体中文**
+
+# IT 公司 CEO 像素头像能力包 (`tron.tech-ceo-avatars`)
+
+这是一个基于 `eliteforge-agent-framework` 声明式能力包协议的 **Tron** 纯资源能力包（Tier 2a：`platform: "any"`，`runtime: "declarative"`）。它通过 `tron/avatars.json` 向 Tron 宿主贡献 12 位全球头部 IT / AI 公司代表人物的复古 16-bit 像素风格 Agent 头像，不含任何原生二进制、后台进程或工具权限。
+
+安装并启用后，可在 Agent 配置的头像选择器中直接选用（持久化 ID 格式为 `pack:tron.tech-ceo-avatars/<id>`），所有头像均标记 `"pixelated": true`，以保持清晰的像素锐度。
+
+## 头像一览
+
+| 预览 | ID | 显示名称 | 公司 / 身份 | 持久化 ID |
+| --- | --- | --- | --- | --- |
+| <img src="avatars/sam-altman.webp" width="64" height="64" alt="Sam Altman"> | `sam-altman` | Sam Altman · OpenAI | OpenAI CEO | `pack:tron.tech-ceo-avatars/sam-altman` |
+| <img src="avatars/tibo.webp" width="64" height="64" alt="Tibo"> | `tibo` | Tibo · OpenAI | OpenAI 产品负责人（Reset 彩蛋） | `pack:tron.tech-ceo-avatars/tibo` |
+| <img src="avatars/dario-amodei.webp" width="64" height="64" alt="Dario Amodei"> | `dario-amodei` | Dario Amodei · Anthropic | Anthropic 联合创始人兼 CEO | `pack:tron.tech-ceo-avatars/dario-amodei` |
+| <img src="avatars/jensen-huang.webp" width="64" height="64" alt="Jensen Huang"> | `jensen-huang` | 黄仁勋 · NVIDIA | NVIDIA 创始人兼 CEO | `pack:tron.tech-ceo-avatars/jensen-huang` |
+| <img src="avatars/elon-musk.webp" width="64" height="64" alt="Elon Musk"> | `elon-musk` | Elon Musk · xAI / Tesla | xAI / Tesla / SpaceX CEO | `pack:tron.tech-ceo-avatars/elon-musk` |
+| <img src="avatars/tim-cook.webp" width="64" height="64" alt="Tim Cook"> | `tim-cook` | Tim Cook · Apple | Apple CEO | `pack:tron.tech-ceo-avatars/tim-cook` |
+| <img src="avatars/satya-nadella.webp" width="64" height="64" alt="Satya Nadella"> | `satya-nadella` | Satya Nadella · Microsoft | Microsoft CEO | `pack:tron.tech-ceo-avatars/satya-nadella` |
+| <img src="avatars/sundar-pichai.webp" width="64" height="64" alt="Sundar Pichai"> | `sundar-pichai` | Sundar Pichai · Google | Google / Alphabet CEO | `pack:tron.tech-ceo-avatars/sundar-pichai` |
+| <img src="avatars/mark-zuckerberg.webp" width="64" height="64" alt="Mark Zuckerberg"> | `mark-zuckerberg` | Mark Zuckerberg · Meta | Meta 创始人兼 CEO | `pack:tron.tech-ceo-avatars/mark-zuckerberg` |
+| <img src="avatars/liang-wenfeng.webp" width="64" height="64" alt="Liang Wenfeng"> | `liang-wenfeng` | 梁文锋 · DeepSeek | DeepSeek 创始人兼 CEO | `pack:tron.tech-ceo-avatars/liang-wenfeng` |
+| <img src="avatars/lei-jun.webp" width="64" height="64" alt="Lei Jun"> | `lei-jun` | 雷军 · Xiaomi | 小米创始人兼 CEO | `pack:tron.tech-ceo-avatars/lei-jun` |
+| <img src="avatars/jeff-bezos.webp" width="64" height="64" alt="Jeff Bezos"> | `jeff-bezos` | Jeff Bezos · Amazon | Amazon 创始人 | `pack:tron.tech-ceo-avatars/jeff-bezos` |
+
+所有图片均为 `1024×1024` WebP（质量 90，method 6），单文件约 20–31 KB，远低于 Tron 宿主 `2 MiB` 单文件上限，在 48px 小尺寸头像和高分屏预览中均清晰锐利。
+
+## 契约与目录结构
+
+```text
+eliteforge-capability-tech-ceo-avatars/
+├── manifest.json          # 能力包清单（platform: any, runtime: declarative, framework: ^1.2.0）
+├── tron/
+│   └── avatars.json       # Tron 可选头像贡献声明（version: 1, pixelated: true）
+├── avatars/
+│   └── *.webp             # 12 张 1024×1024 复古 16-bit 像素头像
+├── scripts/
+│   ├── archive.mjs        # 确定性 ZIP32 + SHA-256 checksums.json 打包器
+│   ├── build.mjs          # 对齐 Framework 与 host_avatars.rs 的静态校验与构建逻辑
+│   └── project.mjs        # Makefile 统一入口
+├── assets/mitna/          # MITNA-1.0 许可徽章
+├── Makefile
+├── LICENSE
+├── README.md
+└── README.zh-CN.md
+```
+
+## 构建与校验
+
+仓库根目录提供统一 [Makefile](Makefile)（兼容 GNU Make 3.81，零外部依赖，仅需 Node.js >= 22）：
+
+```sh
+make doctor   # 检查 Node.js 版本与目录结构
+make lint     # 校验 manifest.json、tron/avatars.json 及全部头像资源
+make build    # 生成确定性 ZIP 归档（含 checksums.json 与 build-info.json）
+```
+
+产物输出在：
+
+```text
+output/tron.tech-ceo-avatars.any-0.1.0.zip
+```
+
+## 新增头像
+
+1. 将新的正方形像素头像（支持 `png` / `jpg` / `jpeg` / `gif` / `webp` / `svg` / `ico`，<= 2 MiB，推荐 `1024×1024` WebP）放入 `avatars/<id>.webp`。
+2. 在 `tron/avatars.json` 的 `avatars` 数组中追加条目（须包含 `id`、`label.zh-CN`、`label.en-US`、`file`、`pixelated: true`；单包上限 64 张）。
+3. 在 `manifest.json` 的 `resources` 数组中登记该文件路径。
+4. 执行 `make lint && make build` 重新校验并打包。
+
+## 声明
+
+本能力包内的头像为 AI 生成的风格化像素艺术肖像插画，仅用于 Tron 本地 Agent 个性化头像展示，不代表相关个人或公司官方背书。
+
+## License
+
+<p>
+  <a href="LICENSE">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/mitna/logo-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/mitna/logo-light.svg">
+      <img alt="MITNA-1.0: MIT + NO ANTHROPIC License" src="assets/mitna/logo-dark.svg" height="40">
+    </picture>
+  </a>
+  <br>
+  <a href="LICENSE"><img alt="MITNA-1.0: NO ANTHROPIC" src="assets/mitna/badge.svg"></a>
+</p>
+
+[MIT + NO ANTHROPIC License (MITNA-1.0)](LICENSE) (`LicenseRef-MITNA-1.0`)

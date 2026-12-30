@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "avatars": [
+    {
+      "id": "sam-altman",
+      "label": {
+        "zh-CN": "Sam Altman · OpenAI",
+        "en-US": "Sam Altman · OpenAI"
+      },
+      "file": "avatars/sam-altman.webp",
+      "pixelated": true
+    },
+    {
+      "id": "tibo",
+      "label": {
+        "zh-CN": "Tibo · OpenAI",
+        "en-US": "Tibo · OpenAI"
+      },
+      "file": "avatars/tibo.webp",
+      "pixelated": true
+    },
+    {
+      "id": "dario-amodei",
+      "label": {
+        "zh-CN": "Dario Amodei · Anthropic",
+        "en-US": "Dario Amodei · Anthropic"
+      },
+      "file": "avatars/dario-amodei.webp",
+      "pixelated": true
+    },
+    {
+      "id": "jensen-huang",
+      "label": {
+        "zh-CN": "黄仁勋 · NVIDIA",
+        "en-US": "Jensen Huang · NVIDIA"
+      },
+      "file": "avatars/jensen-huang.webp",
+      "pixelated": true
+    },
+    {
+      "id": "elon-musk",
+      "label": {
+        "zh-CN": "Elon Musk · xAI / Tesla",
+        "en-US": "Elon Musk · xAI / Tesla"
+      },
+      "file": "avatars/elon-musk.webp",
+      "pixelated": true
+    },
+    {
+      "id": "tim-cook",
+      "label": {
+        "zh-CN": "Tim Cook · Apple",
+        "en-US": "Tim Cook · Apple"
+      },
+      "file": "avatars/tim-cook.webp",
+      "pixelated": true
+    },
+    {
+      "id": "satya-nadella",
+      "label": {
+        "zh-CN": "Satya Nadella · Microsoft",
+        "en-US": "Satya Nadella · Microsoft"
+      },
+      "file": "avatars/satya-nadella.webp",
+      "pixelated": true
+    },
+    {
+      "id": "sundar-pichai",
+      "label": {
+        "zh-CN": "Sundar Pichai · Google",
+        "en-US": "Sundar Pichai · Google"
+      },
+      "file": "avatars/sundar-pichai.webp",
+      "pixelated": true
+    },
+    {
+      "id": "mark-zuckerberg",
+      "label": {
+        "zh-CN": "Mark Zuckerberg · Meta",
+        "en-US": "Mark Zuckerberg · Meta"
+      },
+      "file": "avatars/mark-zuckerberg.webp",
+      "pixelated": true
+    },
+    {
+      "id": "liang-wenfeng",
+      "label": {
+        "zh-CN": "梁文锋 · DeepSeek",
+        "en-US": "Liang Wenfeng · DeepSeek"
+      },
+      "file": "avatars/liang-wenfeng.webp",
+      "pixelated": true
+    },
+    {
+      "id": "lei-jun",
+      "label": {
+        "zh-CN": "雷军 · Xiaomi",
+        "en-US": "Lei Jun · Xiaomi"
+      },
+      "file": "avatars/lei-jun.webp",
+      "pixelated": true
+    },
+    {
+      "id": "jeff-bezos",
+      "label": {
+        "zh-CN": "Jeff Bezos · Amazon",
+        "en-US": "Jeff Bezos · Amazon"
+      },
+      "file": "avatars/jeff-bezos.webp",
+      "pixelated": true
+    }
+  ]
+}

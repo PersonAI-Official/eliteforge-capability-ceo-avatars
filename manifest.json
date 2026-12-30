@@ -1,0 +1,32 @@
+{
+  "manifest_version": 1,
+  "id": "tron.tech-ceo-avatars",
+  "name": "Tech CEO Pixel Avatars",
+  "category": "tools",
+  "platform": "any",
+  "runtime": "declarative",
+  "description": {
+    "zh-CN": "精选 12 位全球头部 IT 与 AI 公司代表人物的复古 16-bit 像素风格 Agent 头像包（含 Sam Altman、Tibo、Dario Amodei、梁文锋、黄仁勋、马斯克、库克、纳德拉、皮查伊、扎克伯格、雷军、贝索斯）。纯声明资源包，无原生二进制。",
+    "en": "A curated pack of 12 retro 16-bit pixel-art Agent avatars featuring iconic leaders from top IT and AI companies (Sam Altman, Tibo, Dario Amodei, Liang Wenfeng, Jensen Huang, Elon Musk, Tim Cook, Satya Nadella, Sundar Pichai, Mark Zuckerberg, Lei Jun, and Jeff Bezos). Pure declarative resource pack with no native binary."
+  },
+  "version": "0.1.0",
+  "framework": "^1.2.0",
+  "resources": [
+    "README.md",
+    "README.zh-CN.md",
+    "build-info.json",
+    "tron/avatars.json",
+    "avatars/sam-altman.webp",
+    "avatars/tibo.webp",
+    "avatars/dario-amodei.webp",
+    "avatars/jensen-huang.webp",
+    "avatars/elon-musk.webp",
+    "avatars/tim-cook.webp",
+    "avatars/satya-nadella.webp",
+    "avatars/sundar-pichai.webp",
+    "avatars/mark-zuckerberg.webp",
+    "avatars/liang-wenfeng.webp",
+    "avatars/lei-jun.webp",
+    "avatars/jeff-bezos.webp"
+  ]
+}
