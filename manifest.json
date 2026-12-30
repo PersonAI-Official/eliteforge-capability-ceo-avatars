@@ -2,7 +2,7 @@
   "manifest_version": 1,
   "id": "tron.tech-ceo-avatars",
   "name": "Tech CEO Pixel Avatars",
-  "category": "tools",
+  "category": "avatars",
   "platform": "any",
   "runtime": "declarative",
   "description": {
