@@ -2,7 +2,7 @@
 
 # IT 公司 CEO 像素头像能力包 (`tron.tech-ceo-avatars`)
 
-这是一个基于 `eliteforge-agent-framework` 声明式能力包协议的 **Tron** 纯资源能力包（Tier 2a：`platform: "any"`，`runtime: "declarative"`）。它通过 `tron/avatars.json` 向 Tron 宿主贡献 19 位全球头部 IT / AI / 开源代表人物的复古 16-bit 像素风格 Agent 头像，不含任何原生二进制、后台进程或工具权限。
+这是一个基于 `eliteforge-agent-framework` 声明式能力包协议的 **Tron** 纯资源能力包（Tier 2a：`platform: "any"`，`runtime: "declarative"`）。它通过 `tron/avatars.json` 向 Tron 宿主贡献全球头部 IT / AI / 开源代表人物的复古 16-bit 像素风格 Agent 头像，不含任何原生二进制、后台进程或工具权限。
 
 安装并启用后，可在 Agent 配置的头像选择器中直接选用（持久化 ID 格式为 `pack:tron.tech-ceo-avatars/<id>`），所有头像均标记 `"pixelated": true`，以保持清晰的像素锐度。
 
@@ -40,7 +40,7 @@ eliteforge-capability-tech-ceo-avatars/
 ├── tron/
 │   └── avatars.json       # Tron 可选头像贡献声明（version: 1, pixelated: true）
 ├── avatars/
-│   └── *.webp             # 19 张 1024×1024 复古 16-bit 像素头像
+│   └── *.webp             # 1024×1024 复古 16-bit 像素头像
 ├── scripts/
 │   ├── archive.mjs        # 确定性 ZIP32 + SHA-256 checksums.json 打包器
 │   ├── build.mjs          # 对齐 Framework 与 host_avatars.rs 的静态校验与构建逻辑

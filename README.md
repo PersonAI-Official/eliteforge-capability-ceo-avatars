@@ -2,7 +2,7 @@
 
 # Tech CEO Pixel Avatars (`tron.tech-ceo-avatars`)
 
-A pure-declarative **Tron** capability pack (Tier 2a: `platform: "any"`, `runtime: "declarative"`) built on the `eliteforge-agent-framework` dynamic capability pack protocol. It contributes 19 retro 16-bit pixel-art Agent avatars of iconic leaders from top IT, AI, and open-source communities via `tron/avatars.json`, with no native binaries, background processes, or tool permissions.
+A pure-declarative **Tron** capability pack (Tier 2a: `platform: "any"`, `runtime: "declarative"`) built on the `eliteforge-agent-framework` dynamic capability pack protocol. It contributes retro 16-bit pixel-art Agent avatars of iconic leaders from top IT, AI, and open-source communities via `tron/avatars.json`, with no native binaries, background processes, or tool permissions.
 
 Once installed and enabled, all avatars appear in Tron's Agent avatar picker using persisted IDs of the form `pack:tron.tech-ceo-avatars/<id>`, with `"pixelated": true` for crisp nearest-neighbor pixel rendering.
 
@@ -40,7 +40,7 @@ eliteforge-capability-tech-ceo-avatars/
 ├── tron/
 │   └── avatars.json       # Tron avatar contribution (version: 1, pixelated: true)
 ├── avatars/
-│   └── *.webp             # 19 retro 16-bit pixel-art portraits (1024×1024 WebP)
+│   └── *.webp             # Retro 16-bit pixel-art portraits (1024×1024 WebP)
 ├── scripts/
 │   ├── archive.mjs        # Deterministic ZIP32 + SHA-256 checksums.json packager
 │   ├── build.mjs          # Static validator mirroring Framework & host_avatars.rs rules
