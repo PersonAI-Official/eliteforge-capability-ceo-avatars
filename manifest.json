@@ -9,7 +9,7 @@
     "zh-CN": "精选全球头部 IT、AI 与开源代表人物的复古 16-bit 像素风格 Agent 头像包。纯声明资源包，无原生二进制。",
     "en": "A curated pack of retro 16-bit pixel-art Agent avatars featuring iconic leaders from top IT, AI, and open-source communities. Pure declarative resource pack with no native binary."
   },
-  "version": "0.2.0",
+  "version": "0.3.0",
   "framework": "^1.2.0",
   "resources": [
     "README.md",
@@ -34,6 +34,9 @@
     "avatars/jack-ma.webp",
     "avatars/lei-jun.webp",
     "avatars/jeff-bezos.webp",
-    "avatars/linus-torvalds.webp"
+    "avatars/linus-torvalds.webp",
+    "avatars/yu-donglai.webp",
+    "avatars/cui-peijun.webp",
+    "avatars/liu-qiangdong.webp"
   ]
 }

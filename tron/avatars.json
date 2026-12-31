@@ -171,6 +171,33 @@
       },
       "file": "avatars/linus-torvalds.webp",
       "pixelated": true
+    },
+    {
+      "id": "yu-donglai",
+      "label": {
+        "zh-CN": "于东来 · 胖东来",
+        "en-US": "Yu Donglai · Pangdonglai"
+      },
+      "file": "avatars/yu-donglai.webp",
+      "pixelated": true
+    },
+    {
+      "id": "cui-peijun",
+      "label": {
+        "zh-CN": "崔培军 · 河南矿山",
+        "en-US": "Cui Peijun · Henan Mine"
+      },
+      "file": "avatars/cui-peijun.webp",
+      "pixelated": true
+    },
+    {
+      "id": "liu-qiangdong",
+      "label": {
+        "zh-CN": "刘强东 · 京东",
+        "en-US": "Richard Liu · JD.com"
+      },
+      "file": "avatars/liu-qiangdong.webp",
+      "pixelated": true
     }
   ]
 }

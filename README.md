@@ -29,6 +29,9 @@ Once installed and enabled, all avatars appear in Tron's Agent avatar picker usi
 | <img src="avatars/lei-jun.webp" width="64" height="64" alt="Lei Jun"> | `lei-jun` | Lei Jun · Xiaomi | Founder & CEO, Xiaomi | `pack:tron.tech-ceo-avatars/lei-jun` |
 | <img src="avatars/jeff-bezos.webp" width="64" height="64" alt="Jeff Bezos"> | `jeff-bezos` | Jeff Bezos · Amazon | Founder, Amazon | `pack:tron.tech-ceo-avatars/jeff-bezos` |
 | <img src="avatars/linus-torvalds.webp" width="64" height="64" alt="Linus Torvalds"> | `linus-torvalds` | Linus Torvalds · Linux | Creator, Linux / Git | `pack:tron.tech-ceo-avatars/linus-torvalds` |
+| <img src="avatars/yu-donglai.webp" width="64" height="64" alt="Yu Donglai"> | `yu-donglai` | Yu Donglai · Pangdonglai | Founder & Chairman, Pangdonglai | `pack:tron.tech-ceo-avatars/yu-donglai` |
+| <img src="avatars/cui-peijun.webp" width="64" height="64" alt="Cui Peijun"> | `cui-peijun` | Cui Peijun · Henan Mine | Founder & Chairman, Henan Mine Crane | `pack:tron.tech-ceo-avatars/cui-peijun` |
+| <img src="avatars/liu-qiangdong.webp" width="64" height="64" alt="Richard Liu"> | `liu-qiangdong` | Richard Liu · JD.com | Founder & Chairman, JD.com | `pack:tron.tech-ceo-avatars/liu-qiangdong` |
 
 Each portrait uses a retro `~48×48`–`56×56` logical pixel grid (chunky visible square pixels across the face) and is exported as a `1024×1024` WebP (quality 90, method 6) so edges stay sharp on high-DPI displays and well under Tron's `2 MiB` per-avatar limit.
 
@@ -73,7 +76,7 @@ make build    # Build deterministic checksummed ZIP into output/
 Output artifact:
 
 ```text
-output/tron.tech-ceo-avatars.any-0.2.0.zip
+output/tron.tech-ceo-avatars.any-0.3.0.zip
 ```
 
 ## Adding More Avatars

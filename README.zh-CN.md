@@ -29,6 +29,9 @@
 | <img src="avatars/lei-jun.webp" width="64" height="64" alt="Lei Jun"> | `lei-jun` | 雷军 · Xiaomi | 小米创始人兼 CEO | `pack:tron.tech-ceo-avatars/lei-jun` |
 | <img src="avatars/jeff-bezos.webp" width="64" height="64" alt="Jeff Bezos"> | `jeff-bezos` | Jeff Bezos · Amazon | Amazon 创始人 | `pack:tron.tech-ceo-avatars/jeff-bezos` |
 | <img src="avatars/linus-torvalds.webp" width="64" height="64" alt="Linus Torvalds"> | `linus-torvalds` | Linus Torvalds · Linux | Linux / Git 创始人 | `pack:tron.tech-ceo-avatars/linus-torvalds` |
+| <img src="avatars/yu-donglai.webp" width="64" height="64" alt="于东来"> | `yu-donglai` | 于东来 · 胖东来 | 胖东来创始人兼董事长 | `pack:tron.tech-ceo-avatars/yu-donglai` |
+| <img src="avatars/cui-peijun.webp" width="64" height="64" alt="崔培军"> | `cui-peijun` | 崔培军 · 河南矿山 | 河南矿山创始人兼董事长 | `pack:tron.tech-ceo-avatars/cui-peijun` |
+| <img src="avatars/liu-qiangdong.webp" width="64" height="64" alt="刘强东"> | `liu-qiangdong` | 刘强东 · 京东 | 京东创始人兼董事局主席 | `pack:tron.tech-ceo-avatars/liu-qiangdong` |
 
 所有头像采用统一的复古 `~48×48`～`56×56` 逻辑像素网格（面部五官与肤色均为清晰大块方格），导出为 `1024×1024` WebP（质量 90，method 6），远低于 Tron 宿主 `2 MiB` 单文件上限，在 48px 小尺寸头像和高分屏大图预览中均锐利清晰。
 
@@ -73,7 +76,7 @@ make build    # 生成确定性 ZIP 归档（含 checksums.json 与 build-info.j
 产物输出在：
 
 ```text
-output/tron.tech-ceo-avatars.any-0.2.0.zip
+output/tron.tech-ceo-avatars.any-0.3.0.zip
 ```
 
 ## 新增头像
