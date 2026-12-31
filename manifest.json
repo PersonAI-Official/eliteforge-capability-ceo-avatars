@@ -9,7 +9,7 @@
     "zh-CN": "精选 19 位全球头部 IT、AI 与开源代表人物的复古 16-bit 像素风格 Agent 头像包（含 Sam Altman、Tibo、Dario Amodei、梁文锋、黄仁勋、苏姿丰、马斯克、乔布斯、库克、比尔·盖茨、纳德拉、皮查伊、扎克伯格、张一鸣、马化腾、马云、雷军、贝索斯、Linus Torvalds）。纯声明资源包，无原生二进制。",
     "en": "A curated pack of 19 retro 16-bit pixel-art Agent avatars featuring iconic leaders from top IT, AI, and open-source communities (Sam Altman, Tibo, Dario Amodei, Liang Wenfeng, Jensen Huang, Lisa Su, Elon Musk, Steve Jobs, Tim Cook, Bill Gates, Satya Nadella, Sundar Pichai, Mark Zuckerberg, Zhang Yiming, Pony Ma, Jack Ma, Lei Jun, Jeff Bezos, and Linus Torvalds). Pure declarative resource pack with no native binary."
   },
-  "version": "0.1.0",
+  "version": "0.2.0",
   "framework": "^1.2.0",
   "resources": [
     "README.md",

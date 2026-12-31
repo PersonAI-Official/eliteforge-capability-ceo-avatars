@@ -65,7 +65,7 @@ make build    # Build deterministic checksummed ZIP into output/
 Output artifact:
 
 ```text
-output/tron.tech-ceo-avatars.any-0.1.0.zip
+output/tron.tech-ceo-avatars.any-0.2.0.zip
 ```
 
 ## Adding More Avatars

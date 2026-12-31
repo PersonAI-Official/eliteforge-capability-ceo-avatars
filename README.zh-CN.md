@@ -65,7 +65,7 @@ make build    # 生成确定性 ZIP 归档（含 checksums.json 与 build-info.j
 产物输出在：
 
 ```text
-output/tron.tech-ceo-avatars.any-0.1.0.zip
+output/tron.tech-ceo-avatars.any-0.2.0.zip
 ```
 
 ## 新增头像
