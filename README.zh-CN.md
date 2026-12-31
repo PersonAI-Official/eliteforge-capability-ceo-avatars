@@ -30,7 +30,7 @@
 | <img src="avatars/jeff-bezos.webp" width="64" height="64" alt="Jeff Bezos"> | `jeff-bezos` | Jeff Bezos · Amazon | Amazon 创始人 | `pack:tron.tech-ceo-avatars/jeff-bezos` |
 | <img src="avatars/linus-torvalds.webp" width="64" height="64" alt="Linus Torvalds"> | `linus-torvalds` | Linus Torvalds · Linux | Linux / Git 创始人 | `pack:tron.tech-ceo-avatars/linus-torvalds` |
 
-所有图片均为 `1024×1024` WebP（质量 90，method 6），单文件约 20–31 KB，远低于 Tron 宿主 `2 MiB` 单文件上限，在 48px 小尺寸头像和高分屏预览中均清晰锐利。
+所有图片均为 `1024×1024` WebP（质量 90，method 6），远低于 Tron 宿主 `2 MiB` 单文件上限，在 48px 小尺寸头像和高分屏预览中均清晰锐利。
 
 ## 契约与目录结构
 

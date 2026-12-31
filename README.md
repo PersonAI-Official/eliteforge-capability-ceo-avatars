@@ -30,7 +30,7 @@ Once installed and enabled, all avatars appear in Tron's Agent avatar picker usi
 | <img src="avatars/jeff-bezos.webp" width="64" height="64" alt="Jeff Bezos"> | `jeff-bezos` | Jeff Bezos · Amazon | Founder, Amazon | `pack:tron.tech-ceo-avatars/jeff-bezos` |
 | <img src="avatars/linus-torvalds.webp" width="64" height="64" alt="Linus Torvalds"> | `linus-torvalds` | Linus Torvalds · Linux | Creator, Linux / Git | `pack:tron.tech-ceo-avatars/linus-torvalds` |
 
-Each portrait is encoded as a `1024×1024` WebP (quality 90, method 6, ~20–31 KB per image), well under Tron's `2 MiB` per-avatar limit.
+Each portrait is encoded as a `1024×1024` WebP (quality 90, method 6), well under Tron's `2 MiB` per-avatar limit.
 
 ## Structure
 
