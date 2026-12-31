@@ -2,7 +2,7 @@
 
 # 商业领袖与科技 CEO 像素头像能力包 (`tron.ceo-avatars`)
 
-这是一个基于 `eliteforge-agent-framework` 声明式能力包协议的 **Tron** 纯资源能力包（Tier 2a：`platform: "any"`，`runtime: "declarative"`）。它通过 `tron/avatars.json` 向 Tron 宿主贡献全球知名科技与商业领袖的复古 16-bit 像素风格 Agent 头像，不含任何原生二进制、后台进程或工具权限。
+这是一个基于 `eliteforge-agent-framework` 声明式能力包协议的 **Tron** 纯资源能力包（`platform: "any"`，`runtime: "declarative"`）。它通过 `tron/avatars.json` 向 Tron 宿主贡献全球知名科技与商业领袖的复古 16-bit 像素风格 Agent 头像，不含任何原生二进制、后台进程或工具权限。
 
 安装并启用后，可在 Agent 配置的头像选择器中直接选用（持久化 ID 格式为 `pack:tron.ceo-avatars/<id>`），所有头像均标记 `"pixelated": true`，以保持清晰的像素锐度。
 

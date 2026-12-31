@@ -2,7 +2,7 @@
 
 # CEO Pixel Avatars (`tron.ceo-avatars`)
 
-A pure-declarative **Tron** capability pack (Tier 2a: `platform: "any"`, `runtime: "declarative"`) built on the `eliteforge-agent-framework` dynamic capability pack protocol. It contributes retro 16-bit pixel-art Agent avatars of iconic tech and business leaders via `tron/avatars.json`, with no native binaries, background processes, or tool permissions.
+A pure-declarative **Tron** capability pack (`platform: "any"`, `runtime: "declarative"`) built on the `eliteforge-agent-framework` dynamic capability pack protocol. It contributes retro 16-bit pixel-art Agent avatars of iconic tech and business leaders via `tron/avatars.json`, with no native binaries, background processes, or tool permissions.
 
 Once installed and enabled, all avatars appear in Tron's Agent avatar picker using persisted IDs of the form `pack:tron.ceo-avatars/<id>`, with `"pixelated": true` for crisp nearest-neighbor pixel rendering.
 
