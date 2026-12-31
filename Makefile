@@ -5,9 +5,9 @@ NODE ?= node
 VERSION ?=
 export CAP_VERSION = $(VERSION)
 
-.PHONY: help doctor install clean format lint test build dev deploy capability-tech-ceo-avatars
+.PHONY: help doctor install clean format lint test build dev deploy capability-ceo-avatars
 help doctor install clean format lint test build dev deploy:
 	$(NODE) scripts/project.mjs $@
 
 # 兼容按目标名调用，不列在 help 中。
-capability-tech-ceo-avatars: build
+capability-ceo-avatars: build

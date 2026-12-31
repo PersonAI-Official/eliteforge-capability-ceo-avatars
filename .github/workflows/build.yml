@@ -1,6 +1,6 @@
 name: Build Capability Pack
 
-# Pure-declarative CI, build, and release workflow for tron.tech-ceo-avatars
+# Pure-declarative CI, build, and release workflow for tron.ceo-avatars
 # (platform: "any", runtime: "declarative"). Zero secrets required.
 
 on:
@@ -55,7 +55,7 @@ jobs:
         run: make test
 
   build:
-    name: Build (tron.tech-ceo-avatars)
+    name: Build (tron.ceo-avatars)
     needs: check
     runs-on: ubuntu-24.04
     timeout-minutes: 10
@@ -73,7 +73,7 @@ jobs:
         shell: bash
         run: |
           shopt -s nullglob
-          expected="output/tron.tech-ceo-avatars.any-${{ needs.check.outputs.version }}.zip"
+          expected="output/tron.ceo-avatars.any-${{ needs.check.outputs.version }}.zip"
           matches=( ${expected} )
           if [ ${#matches[@]} -ne 1 ]; then
             echo "Expected exactly one archive matching ${expected}, got ${#matches[@]}" >&2
@@ -95,8 +95,8 @@ jobs:
 
       - uses: actions/upload-artifact@v4
         with:
-          name: tron-tech-ceo-avatars-any
-          path: output/tron.tech-ceo-avatars.any-*.zip
+          name: tron-ceo-avatars-any
+          path: output/tron.ceo-avatars.any-*.zip
           if-no-files-found: error
           retention-days: 14
 
@@ -121,7 +121,7 @@ jobs:
         run: |
           mkdir -p release
           version="${GITHUB_REF_NAME}"
-          src="artifacts/tron-tech-ceo-avatars-any/tron.tech-ceo-avatars.any-${version}.zip"
+          src="artifacts/tron-ceo-avatars-any/tron.ceo-avatars.any-${version}.zip"
           if [[ ! -f "${src}" ]]; then
             echo "Missing expected archive: ${src}" >&2
             exit 1

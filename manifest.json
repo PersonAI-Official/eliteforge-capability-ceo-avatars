@@ -1,15 +1,15 @@
 {
   "manifest_version": 1,
-  "id": "tron.tech-ceo-avatars",
-  "name": "Tech CEO Pixel Avatars",
+  "id": "tron.ceo-avatars",
+  "name": "CEO Pixel Avatars",
   "category": "avatars",
   "platform": "any",
   "runtime": "declarative",
   "description": {
-    "zh-CN": "精选全球头部 IT、AI 与开源代表人物的复古 16-bit 像素风格 Agent 头像包。纯声明资源包，无原生二进制。",
-    "en": "A curated pack of retro 16-bit pixel-art Agent avatars featuring iconic leaders from top IT, AI, and open-source communities. Pure declarative resource pack with no native binary."
+    "zh-CN": "精选全球知名科技与商业领袖的复古 16-bit 像素风格 Agent 头像包。纯声明资源包，无原生二进制。",
+    "en": "A curated pack of retro 16-bit pixel-art Agent avatars featuring iconic tech and business leaders. Pure declarative resource pack with no native binary."
   },
-  "version": "0.3.0",
+  "version": "0.4.0",
   "framework": "^1.2.0",
   "resources": [
     "README.md",

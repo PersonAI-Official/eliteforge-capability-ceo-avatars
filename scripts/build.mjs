@@ -1,4 +1,4 @@
-// Build the pure-declarative `tron.tech-ceo-avatars` pack: mirror the
+// Build the pure-declarative `tron.ceo-avatars` pack: mirror the
 // Framework manifest rules and Tron `host_avatars.rs` contract statically,
 // reject any native binary artifact, then emit a deterministic checksummed ZIP.
 // Node.js >= 22, zero dependencies.
@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { archive } from './archive.mjs';
 
-export const PACK_ID = 'tron.tech-ceo-avatars';
+export const PACK_ID = 'tron.ceo-avatars';
 export const EXPECTED_PLATFORM = 'any';
 export const EXPECTED_RUNTIME = 'declarative';
 export const BUILD_INFO = 'build-info.json';
@@ -251,7 +251,7 @@ export function build(root, { version = '' } = {}) {
   if (fs.existsSync(output) && fs.lstatSync(output).isSymbolicLink()) throw new Error('output must not be a symlink');
   fs.mkdirSync(output, { recursive: true });
   for (const name of fs.readdirSync(output)) {
-    if (/^tron\.tech-ceo-avatars\..*\.zip$/.test(name)) fs.rmSync(path.join(output, name), { force: true });
+    if (/^tron\.ceo-avatars\..*\.zip$/.test(name)) fs.rmSync(path.join(output, name), { force: true });
   }
   const destination = path.join(output, `${manifest.id}.any-${manifest.version}.zip`);
   fs.writeFileSync(destination, bytes);
