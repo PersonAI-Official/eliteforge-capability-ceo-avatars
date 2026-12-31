@@ -2,7 +2,7 @@
 
 # Tech CEO Pixel Avatars (`tron.tech-ceo-avatars`)
 
-A pure-declarative **Tron** capability pack (Tier 2a: `platform: "any"`, `runtime: "declarative"`) built on the `eliteforge-agent-framework` dynamic capability pack protocol. It contributes 12 retro 16-bit pixel-art Agent avatars of iconic leaders from top IT and AI companies via `tron/avatars.json`, with no native binaries, background processes, or tool permissions.
+A pure-declarative **Tron** capability pack (Tier 2a: `platform: "any"`, `runtime: "declarative"`) built on the `eliteforge-agent-framework` dynamic capability pack protocol. It contributes 19 retro 16-bit pixel-art Agent avatars of iconic leaders from top IT, AI, and open-source communities via `tron/avatars.json`, with no native binaries, background processes, or tool permissions.
 
 Once installed and enabled, all avatars appear in Tron's Agent avatar picker using persisted IDs of the form `pack:tron.tech-ceo-avatars/<id>`, with `"pixelated": true` for crisp nearest-neighbor pixel rendering.
 
@@ -15,13 +15,20 @@ Once installed and enabled, all avatars appear in Tron's Agent avatar picker usi
 | <img src="avatars/dario-amodei.webp" width="64" height="64" alt="Dario Amodei"> | `dario-amodei` | Dario Amodei · Anthropic | Co-founder & CEO, Anthropic | `pack:tron.tech-ceo-avatars/dario-amodei` |
 | <img src="avatars/jensen-huang.webp" width="64" height="64" alt="Jensen Huang"> | `jensen-huang` | Jensen Huang · NVIDIA | Founder & CEO, NVIDIA | `pack:tron.tech-ceo-avatars/jensen-huang` |
 | <img src="avatars/elon-musk.webp" width="64" height="64" alt="Elon Musk"> | `elon-musk` | Elon Musk · xAI / Tesla | CEO, xAI / Tesla / SpaceX | `pack:tron.tech-ceo-avatars/elon-musk` |
+| <img src="avatars/steve-jobs.webp" width="64" height="64" alt="Steve Jobs"> | `steve-jobs` | Steve Jobs · Apple | Co-founder, Apple | `pack:tron.tech-ceo-avatars/steve-jobs` |
 | <img src="avatars/tim-cook.webp" width="64" height="64" alt="Tim Cook"> | `tim-cook` | Tim Cook · Apple | CEO, Apple | `pack:tron.tech-ceo-avatars/tim-cook` |
+| <img src="avatars/bill-gates.webp" width="64" height="64" alt="Bill Gates"> | `bill-gates` | Bill Gates · Microsoft | Co-founder, Microsoft | `pack:tron.tech-ceo-avatars/bill-gates` |
 | <img src="avatars/satya-nadella.webp" width="64" height="64" alt="Satya Nadella"> | `satya-nadella` | Satya Nadella · Microsoft | CEO, Microsoft | `pack:tron.tech-ceo-avatars/satya-nadella` |
 | <img src="avatars/sundar-pichai.webp" width="64" height="64" alt="Sundar Pichai"> | `sundar-pichai` | Sundar Pichai · Google | CEO, Google / Alphabet | `pack:tron.tech-ceo-avatars/sundar-pichai` |
 | <img src="avatars/mark-zuckerberg.webp" width="64" height="64" alt="Mark Zuckerberg"> | `mark-zuckerberg` | Mark Zuckerberg · Meta | Founder & CEO, Meta | `pack:tron.tech-ceo-avatars/mark-zuckerberg` |
+| <img src="avatars/lisa-su.webp" width="64" height="64" alt="Lisa Su"> | `lisa-su` | Lisa Su · AMD | CEO, AMD | `pack:tron.tech-ceo-avatars/lisa-su` |
 | <img src="avatars/liang-wenfeng.webp" width="64" height="64" alt="Liang Wenfeng"> | `liang-wenfeng` | Liang Wenfeng · DeepSeek | Founder & CEO, DeepSeek | `pack:tron.tech-ceo-avatars/liang-wenfeng` |
+| <img src="avatars/zhang-yiming.webp" width="64" height="64" alt="Zhang Yiming"> | `zhang-yiming` | Zhang Yiming · ByteDance | Founder, ByteDance | `pack:tron.tech-ceo-avatars/zhang-yiming` |
+| <img src="avatars/pony-ma.webp" width="64" height="64" alt="Pony Ma"> | `pony-ma` | Pony Ma · Tencent | Founder & CEO, Tencent | `pack:tron.tech-ceo-avatars/pony-ma` |
+| <img src="avatars/jack-ma.webp" width="64" height="64" alt="Jack Ma"> | `jack-ma` | Jack Ma · Alibaba | Co-founder, Alibaba | `pack:tron.tech-ceo-avatars/jack-ma` |
 | <img src="avatars/lei-jun.webp" width="64" height="64" alt="Lei Jun"> | `lei-jun` | Lei Jun · Xiaomi | Founder & CEO, Xiaomi | `pack:tron.tech-ceo-avatars/lei-jun` |
 | <img src="avatars/jeff-bezos.webp" width="64" height="64" alt="Jeff Bezos"> | `jeff-bezos` | Jeff Bezos · Amazon | Founder, Amazon | `pack:tron.tech-ceo-avatars/jeff-bezos` |
+| <img src="avatars/linus-torvalds.webp" width="64" height="64" alt="Linus Torvalds"> | `linus-torvalds` | Linus Torvalds · Linux | Creator, Linux / Git | `pack:tron.tech-ceo-avatars/linus-torvalds` |
 
 Each portrait is encoded as a `1024×1024` WebP (quality 90, method 6, ~20–31 KB per image), well under Tron's `2 MiB` per-avatar limit.
 
@@ -33,7 +40,7 @@ eliteforge-capability-tech-ceo-avatars/
 ├── tron/
 │   └── avatars.json       # Tron avatar contribution (version: 1, pixelated: true)
 ├── avatars/
-│   └── *.webp             # 12 retro 16-bit pixel-art portraits (1024×1024 WebP)
+│   └── *.webp             # 19 retro 16-bit pixel-art portraits (1024×1024 WebP)
 ├── scripts/
 │   ├── archive.mjs        # Deterministic ZIP32 + SHA-256 checksums.json packager
 │   ├── build.mjs          # Static validator mirroring Framework & host_avatars.rs rules

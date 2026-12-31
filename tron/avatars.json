@@ -47,12 +47,30 @@
       "pixelated": true
     },
     {
+      "id": "steve-jobs",
+      "label": {
+        "zh-CN": "乔布斯 · Apple",
+        "en-US": "Steve Jobs · Apple"
+      },
+      "file": "avatars/steve-jobs.webp",
+      "pixelated": true
+    },
+    {
       "id": "tim-cook",
       "label": {
         "zh-CN": "Tim Cook · Apple",
         "en-US": "Tim Cook · Apple"
       },
       "file": "avatars/tim-cook.webp",
+      "pixelated": true
+    },
+    {
+      "id": "bill-gates",
+      "label": {
+        "zh-CN": "比尔·盖茨 · Microsoft",
+        "en-US": "Bill Gates · Microsoft"
+      },
+      "file": "avatars/bill-gates.webp",
       "pixelated": true
     },
     {
@@ -83,12 +101,48 @@
       "pixelated": true
     },
     {
+      "id": "lisa-su",
+      "label": {
+        "zh-CN": "苏姿丰 · AMD",
+        "en-US": "Lisa Su · AMD"
+      },
+      "file": "avatars/lisa-su.webp",
+      "pixelated": true
+    },
+    {
       "id": "liang-wenfeng",
       "label": {
         "zh-CN": "梁文锋 · DeepSeek",
         "en-US": "Liang Wenfeng · DeepSeek"
       },
       "file": "avatars/liang-wenfeng.webp",
+      "pixelated": true
+    },
+    {
+      "id": "zhang-yiming",
+      "label": {
+        "zh-CN": "张一鸣 · ByteDance",
+        "en-US": "Zhang Yiming · ByteDance"
+      },
+      "file": "avatars/zhang-yiming.webp",
+      "pixelated": true
+    },
+    {
+      "id": "pony-ma",
+      "label": {
+        "zh-CN": "马化腾 · Tencent",
+        "en-US": "Pony Ma · Tencent"
+      },
+      "file": "avatars/pony-ma.webp",
+      "pixelated": true
+    },
+    {
+      "id": "jack-ma",
+      "label": {
+        "zh-CN": "马云 · Alibaba",
+        "en-US": "Jack Ma · Alibaba"
+      },
+      "file": "avatars/jack-ma.webp",
       "pixelated": true
     },
     {
@@ -107,6 +161,15 @@
         "en-US": "Jeff Bezos · Amazon"
       },
       "file": "avatars/jeff-bezos.webp",
+      "pixelated": true
+    },
+    {
+      "id": "linus-torvalds",
+      "label": {
+        "zh-CN": "Linus Torvalds · Linux",
+        "en-US": "Linus Torvalds · Linux"
+      },
+      "file": "avatars/linus-torvalds.webp",
       "pixelated": true
     }
   ]
