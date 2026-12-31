@@ -30,7 +30,15 @@ Once installed and enabled, all avatars appear in Tron's Agent avatar picker usi
 | <img src="avatars/jeff-bezos.webp" width="64" height="64" alt="Jeff Bezos"> | `jeff-bezos` | Jeff Bezos · Amazon | Founder, Amazon | `pack:tron.tech-ceo-avatars/jeff-bezos` |
 | <img src="avatars/linus-torvalds.webp" width="64" height="64" alt="Linus Torvalds"> | `linus-torvalds` | Linus Torvalds · Linux | Creator, Linux / Git | `pack:tron.tech-ceo-avatars/linus-torvalds` |
 
-Each portrait is encoded as a `1024×1024` WebP (quality 90, method 6), well under Tron's `2 MiB` per-avatar limit.
+Each portrait uses a retro `~48×48`–`56×56` logical pixel grid (chunky visible square pixels across the face) and is exported as a `1024×1024` WebP (quality 90, method 6) so edges stay sharp on high-DPI displays and well under Tron's `2 MiB` per-avatar limit.
+
+## Prompt Template
+
+To generate new avatars that match this pack's cohesive style, replace `{subject}`, `{bg_color}`, and `{dot_color}` in the template below (and add any subtle signature detail such as Tibo's corner `RESET` pill if desired):
+
+```text
+Generate one square (1:1) CHUNKY retro 8-bit/16-bit pixel art portrait avatar of {subject}. CRITICAL STYLE & FRAMING: The FACE ITSELF must be unmistakably chunky, blocky, and pixelated — visible big square pixel blocks on the eyes, nose, mouth, eyebrows, cheeks, forehead, and flat skin-tone shading (strict 48x48 to 56x56 logical pixel grid sprite, like a classic SNES / Stardew Valley portrait). Thick crisp dark pixel outlines, limited ~20-24 flat color palette. NO fine shading, NO realistic face textures, NO high-res pixels, NO smooth gradients, NO anti-aliasing. IMPORTANT FRAMING: The shoulders and torso MUST extend ALL the way down flush to the BOTTOM edge of the square image — NO floating cut-off bust! Centered front-facing head and shoulders with generous safe margin for circular avatar crop, readable at 48px. Background: solid {bg_color} pixel backdrop with 4 tiny crisp {dot_color} square pixel dots spaced cleanly away from the head. No text, no letters, no watermark, no brand logo, no border.
+```
 
 ## Structure
 
@@ -40,7 +48,7 @@ eliteforge-capability-tech-ceo-avatars/
 ├── tron/
 │   └── avatars.json       # Tron avatar contribution (version: 1, pixelated: true)
 ├── avatars/
-│   └── *.webp             # Retro 16-bit pixel-art portraits (1024×1024 WebP)
+│   └── *.webp             # Retro ~48×48–56×56 logical pixel-grid portraits exported as 1024×1024 WebP
 ├── scripts/
 │   ├── archive.mjs        # Deterministic ZIP32 + SHA-256 checksums.json packager
 │   ├── build.mjs          # Static validator mirroring Framework & host_avatars.rs rules

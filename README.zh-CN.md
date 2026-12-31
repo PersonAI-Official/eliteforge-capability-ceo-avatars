@@ -30,7 +30,15 @@
 | <img src="avatars/jeff-bezos.webp" width="64" height="64" alt="Jeff Bezos"> | `jeff-bezos` | Jeff Bezos · Amazon | Amazon 创始人 | `pack:tron.tech-ceo-avatars/jeff-bezos` |
 | <img src="avatars/linus-torvalds.webp" width="64" height="64" alt="Linus Torvalds"> | `linus-torvalds` | Linus Torvalds · Linux | Linux / Git 创始人 | `pack:tron.tech-ceo-avatars/linus-torvalds` |
 
-所有图片均为 `1024×1024` WebP（质量 90，method 6），远低于 Tron 宿主 `2 MiB` 单文件上限，在 48px 小尺寸头像和高分屏预览中均清晰锐利。
+所有头像采用统一的复古 `~48×48`～`56×56` 逻辑像素网格（面部五官与肤色均为清晰大块方格），导出为 `1024×1024` WebP（质量 90，method 6），远低于 Tron 宿主 `2 MiB` 单文件上限，在 48px 小尺寸头像和高分屏大图预览中均锐利清晰。
+
+## 生成提示词模板
+
+如需新增风格完全一致的头像，使用下方提示词模板并替换 `{subject}`、`{bg_color}` 与 `{dot_color}`（如 Tibo 的右上角 `RESET` 按钮等彩蛋可单独追加）：
+
+```text
+Generate one square (1:1) CHUNKY retro 8-bit/16-bit pixel art portrait avatar of {subject}. CRITICAL STYLE & FRAMING: The FACE ITSELF must be unmistakably chunky, blocky, and pixelated — visible big square pixel blocks on the eyes, nose, mouth, eyebrows, cheeks, forehead, and flat skin-tone shading (strict 48x48 to 56x56 logical pixel grid sprite, like a classic SNES / Stardew Valley portrait). Thick crisp dark pixel outlines, limited ~20-24 flat color palette. NO fine shading, NO realistic face textures, NO high-res pixels, NO smooth gradients, NO anti-aliasing. IMPORTANT FRAMING: The shoulders and torso MUST extend ALL the way down flush to the BOTTOM edge of the square image — NO floating cut-off bust! Centered front-facing head and shoulders with generous safe margin for circular avatar crop, readable at 48px. Background: solid {bg_color} pixel backdrop with 4 tiny crisp {dot_color} square pixel dots spaced cleanly away from the head. No text, no letters, no watermark, no brand logo, no border.
+```
 
 ## 契约与目录结构
 
@@ -40,7 +48,7 @@ eliteforge-capability-tech-ceo-avatars/
 ├── tron/
 │   └── avatars.json       # Tron 可选头像贡献声明（version: 1, pixelated: true）
 ├── avatars/
-│   └── *.webp             # 1024×1024 复古 16-bit 像素头像
+│   └── *.webp             # 复古 ~48×48–56×56 逻辑像素网格，导出为 1024×1024 WebP
 ├── scripts/
 │   ├── archive.mjs        # 确定性 ZIP32 + SHA-256 checksums.json 打包器
 │   ├── build.mjs          # 对齐 Framework 与 host_avatars.rs 的静态校验与构建逻辑
